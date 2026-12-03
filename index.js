@@ -37,26 +37,19 @@
 
 const circle = {
     r : 14,
-    phiSeven: 22/7,
-    phiGen: 3.14,
-    area : function(){
-        let phi = 0
+    phiSelect : function(){
         if(this.r%7===0){
-            phi=this.phiSeven
+            return 22/7
         }else{
-            phi=this.phiGen
+            return 3.14
         }
+    },
+    area : function(phi){
         return phi*this.r*this.r
     },
-    circumference : function(){
-        let phi = 0
-        if(this.r%7===0){
-            phi=this.phiSeven
-        }else{
-            phi=this.phiGen
-        }
+    circumference : function(phi){
         return 2*phi*this.r
     }
 }
 
-console.log("Luas : "+circle.area()+" Keliling : "+circle.circumference())
+console.log("Luas : "+circle.area(circle.phiSelect())+" Keliling : "+circle.circumference(circle.phiSelect()))
