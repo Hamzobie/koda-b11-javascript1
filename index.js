@@ -44,12 +44,15 @@ const circle = {
             return 3.14
         }
     },
-    area : function(phi){
-        return phi*this.r*this.r
+    area : function(){
+        return this.phiSelect()*this.r*this.r
     },
-    circumference : function(phi){
-        return 2*phi*this.r
+    circumference : function(){
+        return 2*this.phiSelect()*this.r
+    },
+    showCalculation : function(){
+        return "Luas Lingkaran : "+this.area()+" Keliling Lingkaran : "+this.circumference()
     }
 }
 
-console.log("Luas : "+circle.area(circle.phiSelect())+" Keliling : "+circle.circumference(circle.phiSelect()))
+console.log(circle.showCalculation())
