@@ -1,3 +1,12 @@
+### Penjelasan Callback
+1. Untuk membuat callback kita perlu memiliki fungsi utama yang memiliki parameter untuk menampung callback dimana di fungsi calculateCircle terdapat dua parameter yaitu parameter r dan callback.
+2. didalam fungsi utama ini terdapat variabel phi yang nilainya ditentukan oleh nilai r dimana apabila r bernilai 7 atau kelipatanyya maka phi bernilai 22/7 jika bukan maka phi bernilai 3.14
+3. pada fungsi ini callback direturn dengan 2 parameter yaitu parameter r dan phi yang sudah ditentukan
+4. kemudian ada fungsi yang akan digunakan dalam callback yaitu area dan circumference dimana masing-masing mereturn hasil perhitungan luas dan keliling dengan menerima parameter r dan phi yang jika dilakukan call back akan terisi nilai dari r dan phi dari fungsi utama.
+5. Untuk mereturn hasil perhitungan luas kita bisa mengisi parameter fungsi calculateCircle dengan nilai jari-jari dan fungsi  area.
+6. Untuk mereturn hasil perhitungan kelilling kita bisa mengisi parameter fungsi calculateCircle dengan nilai jari-jari dan fungsi circumference
+
+
 ### Penjelasan Method di dalam Object
 1. Mulai
 2. Sebuah object bernama circle yang memiliki key r, phiSeven, phiGen, area, dan circumference
