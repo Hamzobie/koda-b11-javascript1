@@ -27,10 +27,10 @@ const phiSelect = (r) => {
     return phi;
 }
 
-const luasKelilingLingkaran = (r,phi)=>{
-    let luas = phi * r*r;
-    let keliling = 2*phi*r ;
-    return "Luas : "+luas+" Keliling : "+keliling;
+const areaCircumferenceCircle = (r,phi)=>{
+    let area = phi*r*r;
+    let perimeter = 2*phi*r ;
+    return "Luas : "+area+" Keliling : "+perimeter;
 }
 
-console.log(luasKelilingLingkaran(14,phiSelect(14)))
+console.log(areaCircumferenceCircle(14,phiSelect(14)))
