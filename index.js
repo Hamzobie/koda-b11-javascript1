@@ -27,10 +27,10 @@ const phiSelect = (r) => {
     return phi;
 }
 
-const luasKelilingLingkaran = (r)=>{
-    let luas = phiSelect(r) * r*r;
-    let keliling = 2*phiSelect(r)*r ;
+const luasKelilingLingkaran = (r,phi)=>{
+    let luas = phi * r*r;
+    let keliling = 2*phi*r ;
     return "Luas : "+luas+" Keliling : "+keliling;
 }
 
-console.log(luasKelilingLingkaran(14))
+console.log(luasKelilingLingkaran(14,phiSelect(14)))
