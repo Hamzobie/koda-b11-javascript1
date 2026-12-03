@@ -51,8 +51,15 @@ const circle = {
         return 2*this.phiSelect()*this.r
     },
     showCalculation : function(){
-        return "Luas Lingkaran : "+this.area()+" Keliling Lingkaran : "+this.circumference()
+        console.log("Luas Lingkaran : "+this.area()+" Keliling Lingkaran : "+this.circumference())
     }
 }
 
-console.log(circle.showCalculation())
+circle.r = 12
+circle.showCalculation()
+circle.r = 13
+circle.showCalculation()
+circle.r = 1
+circle.showCalculation()
+circle.r = 24
+circle.showCalculation()
