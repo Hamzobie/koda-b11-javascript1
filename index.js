@@ -6,20 +6,19 @@ const calculateCircle = (r,callback)=>{
     }else{
         phi=3.14
     }
-    let res = callback(r,phi)
-    console.log(res)
+    return callback(r,phi)
 }
 
 const area = (r,phi)=>{
-    return "Luas : "+phi*r*r
+    return phi*r*r
 }
 
 const circumference = (r,phi)=>{
-    return "Keliling : "+2*phi*r
+    return 2*phi*r
 }
 
-calculateCircle(14, area)
-calculateCircle(14, circumference)
+console.log("Luas : "+calculateCircle(14, area))
+console.log("Keliling: "+calculateCircle(14, circumference))
 
 //if else situation
 // let r =0
