@@ -19,6 +19,33 @@ const circumference = (r,phi)=>{
 
 console.log("Luas : "+calculateCircle(14, area))
 console.log("Keliling: "+calculateCircle(14, circumference))
+console.log("Luas : "+calculateCircle(4, area))
+console.log("Keliling: "+calculateCircle(4, circumference))
+console.log("Luas : "+calculateCircle(142, area))
+console.log("Keliling: "+calculateCircle(142, circumference))
+
+
+// const calculateCircl = (r,callback,cb)=>{
+//     return callback(r,cb)
+// }
+// const phiSelect =(r,callback)=>{
+//     if(r%7==0){
+//         return callback(r,22/7)
+//     }else{
+//         return callback(r,3.14)
+//     }
+// }
+
+// const areac = (r,phi)=>{
+//     return phi*r*r
+// }
+
+// const circumferenceC = (r,phi)=>{
+//     return 2*phi*r
+// }
+
+// console.log(calculateCircl(14,phiSelect,areac))
+// console.log(calculateCircl(14,phiSelect,circumferenceC))
 
 //if else situation
 // let r =0
