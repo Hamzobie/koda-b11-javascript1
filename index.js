@@ -29,8 +29,8 @@ const phiSelect = (r) => {
 
 const areaCircumferenceCircle = (r,phi)=>{
     let area = phi*r*r;
-    let perimeter = 2*phi*r ;
-    return "Luas : "+area+" Keliling : "+perimeter;
+    let circumference = 2*phi*r ;
+    return "Luas : "+area+" Keliling : "+circumference;
 }
 
 console.log(areaCircumferenceCircle(14,phiSelect(14)))
